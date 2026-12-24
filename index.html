@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Traffic Jam – Support</title>
+  <meta name="description" content="Help and support for Traffic Jam, the three-lane racing game for iPhone.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Same flat palette as the game */
+      --navy: #1d3557; --navy-dark: #14253d; --blue: #457b9d; --blue-dark: #345e78;
+      --cream: #f1faee; --yellow: #ffb703; --yellow-dark: #d99a00; --red: #e63946;
+      --road: #4a4e69; --grass: #8cc97e;
+      --text: #f1faee; --muted: rgba(241,250,238,0.7); --line: rgba(241,250,238,0.12);
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--navy-dark); }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      font-family: "Nunito", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+      background: var(--navy-dark);
+      padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 24px 72px; }
+    header { text-align: center; margin-bottom: 48px; }
+    .art { display: block; width: 180px; height: auto; margin: 0 auto 24px; }
+    h1 { margin: 0; font-weight: 900; font-size: clamp(44px, 10vw, 64px); line-height: 1; color: var(--cream); }
+    .jam { display: inline-block; margin-top: 10px; padding: 4px 18px 6px; border-radius: 12px;
+      background: var(--yellow); color: var(--navy); font-weight: 900; font-size: 24px; letter-spacing: 0.35em;
+      padding-left: calc(18px + 0.35em); }
+    .tagline { color: var(--muted); font-weight: 700; margin-top: 18px; }
+    h2 { font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+      margin: 40px 0 12px 6px; }
+    .card { background: var(--navy); border-radius: 22px; padding: 8px 22px; }
+    .contact { text-align: center; padding: 28px 22px; }
+    .contact p { color: var(--muted); margin: 0 0 20px; font-weight: 600; }
+    /* Flat button with a solid ledge, like the in-game buttons */
+    .button { display: inline-block; text-decoration: none; color: var(--navy); font-weight: 900; font-size: 18px;
+      padding: 14px 28px; border-radius: 16px; background: var(--yellow);
+      box-shadow: 0 5px 0 var(--yellow-dark); transition: transform 0.08s, box-shadow 0.08s; }
+    .button:active { transform: translateY(5px); box-shadow: 0 0 0 var(--yellow-dark); }
+    details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+    details:last-child { border-bottom: none; }
+    summary { cursor: pointer; font-weight: 800; font-size: 17px; list-style: none; display: flex;
+      justify-content: space-between; gap: 12px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--yellow); font-size: 22px; line-height: 1; font-weight: 900; }
+    details[open] summary::after { content: "–"; }
+    details p { color: var(--muted); font-weight: 600; line-height: 1.55; margin: 10px 0 2px; }
+    footer { text-align: center; color: rgba(241,250,238,0.4); font-weight: 700; font-size: 14px; margin-top: 48px; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <!-- Flat road tile with the player's red car and a coin, matching the app icon -->
+      <svg class="art" viewBox="0 0 180 180" aria-hidden="true">
+        <defs><clipPath id="tile"><rect width="180" height="180" rx="40"/></clipPath></defs>
+        <g clip-path="url(#tile)">
+          <rect width="180" height="180" fill="#8cc97e"/>
+          <rect x="0" y="0" width="180" height="28" fill="#82c175"/>
+          <rect x="0" y="56" width="180" height="28" fill="#82c175"/>
+          <rect x="0" y="112" width="180" height="28" fill="#82c175"/>
+          <rect x="0" y="168" width="180" height="28" fill="#82c175"/>
+          <rect x="34" y="0" width="112" height="180" fill="#4a4e69"/>
+          <g fill="#e63946">
+            <rect x="30" y="0" width="8" height="16"/><rect x="30" y="32" width="8" height="16"/>
+            <rect x="30" y="64" width="8" height="16"/><rect x="30" y="96" width="8" height="16"/>
+            <rect x="30" y="128" width="8" height="16"/><rect x="30" y="160" width="8" height="16"/>
+            <rect x="142" y="0" width="8" height="16"/><rect x="142" y="32" width="8" height="16"/>
+            <rect x="142" y="64" width="8" height="16"/><rect x="142" y="96" width="8" height="16"/>
+            <rect x="142" y="128" width="8" height="16"/><rect x="142" y="160" width="8" height="16"/>
+          </g>
+          <g fill="#f1faee">
+            <rect x="30" y="16" width="8" height="16"/><rect x="30" y="48" width="8" height="16"/>
+            <rect x="30" y="80" width="8" height="16"/><rect x="30" y="112" width="8" height="16"/>
+            <rect x="30" y="144" width="8" height="16"/>
+            <rect x="142" y="16" width="8" height="16"/><rect x="142" y="48" width="8" height="16"/>
+            <rect x="142" y="80" width="8" height="16"/><rect x="142" y="112" width="8" height="16"/>
+            <rect x="142" y="144" width="8" height="16"/>
+          </g>
+          <g fill="#f2e9e4">
+            <rect x="69" y="-6" width="4" height="22" rx="2"/><rect x="69" y="40" width="4" height="22" rx="2"/>
+            <rect x="69" y="86" width="4" height="22" rx="2"/><rect x="69" y="132" width="4" height="22" rx="2"/>
+            <rect x="107" y="-6" width="4" height="22" rx="2"/><rect x="107" y="40" width="4" height="22" rx="2"/>
+            <rect x="107" y="86" width="4" height="22" rx="2"/><rect x="107" y="132" width="4" height="22" rx="2"/>
+          </g>
+          <!-- coin -->
+          <circle cx="129" cy="44" r="15" fill="rgba(0,0,0,0.18)"/>
+          <circle cx="127" cy="41" r="15" fill="#fb8500"/>
+          <circle cx="127" cy="41" r="12" fill="#ffb703"/>
+          <path d="M127 34 l2.1 4.6 5 .5 -3.8 3.3 1.1 4.9 -4.4-2.6 -4.4 2.6 1.1-4.9 -3.8-3.3 5-.5z" fill="#fff3c4"/>
+          <!-- player car (same drawing as the game's Classic Red), front facing up -->
+          <g transform="translate(90 104) rotate(-8) scale(0.6) translate(-50 -90)">
+            <rect x="16" y="14" width="76" height="164" rx="24" fill="rgba(0,0,0,0.2)"/>
+            <g fill="#22223b">
+              <rect x="6" y="30" width="18" height="34" rx="4"/><rect x="76" y="30" width="18" height="34" rx="4"/>
+              <rect x="6" y="116" width="18" height="34" rx="4"/><rect x="76" y="116" width="18" height="34" rx="4"/>
+            </g>
+            <rect x="12" y="8" width="76" height="164" rx="24" fill="#e63946"/>
+            <rect x="20" y="60" width="60" height="84" rx="16" fill="#c9313d"/>
+            <rect x="39" y="8" width="8" height="164" fill="#f1faee"/>
+            <rect x="53" y="8" width="8" height="164" fill="#f1faee"/>
+            <polygon points="30,64 70,64 76,84 24,84" fill="#a8dadc"/>
+            <polygon points="25,126 75,126 70,138 30,138" fill="#86bfc2"/>
+            <rect x="20" y="10" width="18" height="8" rx="2.5" fill="#ffe8a3"/>
+            <rect x="62" y="10" width="18" height="8" rx="2.5" fill="#ffe8a3"/>
+            <rect x="22" y="163" width="16" height="6" rx="2" fill="#b82c38"/>
+            <rect x="62" y="163" width="16" height="6" rx="2" fill="#b82c38"/>
+          </g>
+        </g>
+      </svg>
+      <h1>TRAFFIC</h1>
+      <div class="jam">JAM</div>
+      <p class="tagline">Support &amp; help</p>
+    </header>
+
+    <section class="card contact">
+      <p>Found a bug, have a question or an idea for the game? I’d love to hear from you.</p>
+      <a class="button" href="mailto:joejcdigital@gmail.com?subject=Traffic%20Jam%20Support">Email support</a>
+    </section>
+
+    <h2>Frequently asked questions</h2>
+    <section class="card">
+      <details>
+        <summary>How do I play?</summary>
+        <p>Swipe left or right to move your car between the three lanes. Dodge the oncoming cars, lorries, barriers, cones, crates, oil slicks and potholes. You have 3 lives, and each hit costs one. The road speeds up the longer you survive, and you score points for distance and for every coin you grab.</p>
+      </details>
+      <details>
+        <summary>Can I change the controls or difficulty?</summary>
+        <p>Yes. In the game’s Settings, choose Swipe or Tap Sides (tap the left or right half of the screen to change lanes). You can also pick Easy, Normal or Hard. A difficulty change made from the pause menu starts with your next game.</p>
+      </details>
+      <details>
+        <summary>What are coins for?</summary>
+        <p>Every coin adds 50 points to your score and 1 coin to your bank. Spend your bank in the Garage to unlock 10 new cars, from the Taxi to Gold Rush. Coins are saved the moment you pick them up, so you never lose them by quitting a game.</p>
+      </details>
+      <details>
+        <summary>How do I get an extra life?</summary>
+        <p>When you lose your last life, you can choose to watch a short ad to keep going with 1 extra life, once per game. Your score and coins carry on. If no ad is available (for example, when you’re offline), the game goes straight to the results screen.</p>
+      </details>
+      <details>
+        <summary>Why does the game ask to track my activity?</summary>
+        <p>Traffic Jam is free and supported by ads from Google AdMob. Allowing tracking lets ads be more relevant to you. The game works exactly the same if you say no, and you can change your choice any time in Settings › Privacy &amp; Security › Tracking.</p>
+      </details>
+      <details>
+        <summary>There’s no sound. What can I do?</summary>
+        <p>Traffic Jam follows your iPhone’s silent switch, so turn off silent mode first. Then check that Music and Sound Effects are switched on in the game’s Settings.</p>
+      </details>
+      <details>
+        <summary>Will I lose my progress if I delete the app?</summary>
+        <p>Yes. Your best score, coins, unlocked cars and settings are stored only on your iPhone, so deleting Traffic Jam removes them. Updating the app keeps everything.</p>
+      </details>
+    </section>
+
+    <footer>
+      <p>© 2026 JC Digital Studio · <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+  </main>
+</body>
+</html>
